@@ -12,6 +12,6 @@
 
 - **[kucun-yuntai](https://github.com/1024yuqiu/kucun-yuntai)** — 库存云台：导入现成的 Excel 台账，做库存管理、逐行校验与低库存预警。在线演示：https://kucun.lazysudo.cn
 - **[yushan-table-reconcile](https://github.com/1024yuqiu/yushan-table-reconcile)** — 屿杉多表对账：多份 Excel / CSV 互相对账，定位金额对不上、单边账和重复 ID。在线演示：https://excel.lazysudo.cn
-- **[lansui-tea-atelier](https://github.com/1024yuqiu/lansui-tea-atelier)** — 岚穗茶序：茶品牌官网（含内容管理后台），仓库内含 Next.js 源码（source/）与站点构建产物。在线演示：https://tea.lazysudo.cn
+- **[lansui-tea-atelier](https://github.com/1024yuqiu/lansui-tea-atelier)** — 岚穗茶序：茶品牌官网（含内容管理后台），仓库内含完整 Next.js 源码。在线演示：https://tea.lazysudo.cn
 
 主页：https://wuhandiyishenqing.com
